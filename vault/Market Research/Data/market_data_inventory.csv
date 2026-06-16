@@ -1,0 +1,9 @@
+asset,first_year,last_year,years,best_year_return,worst_year_return,source
+SP500,1927,2026,100,0.450222,-0.470665,Yahoo Finance chart API ^GSPC
+NASDAQ100,1985,2026,42,1.019504,-0.418853,Yahoo Finance chart API ^NDX
+DOW,1992,2026,35,0.334516,-0.338371,Yahoo Finance chart API ^DJI
+SPY,1993,2026,34,0.349451,-0.382806,Yahoo Finance chart API SPY
+QQQ,1999,2026,28,0.538332,-0.419367,Yahoo Finance chart API QQQ
+GLD,2004,2026,23,0.636765,-0.283298,Yahoo Finance chart API GLD
+TLT,2002,2026,25,0.288249,-0.328160,Yahoo Finance chart API TLT
+BTC-USD,2014,2026,13,13.688979,-0.735618,Yahoo Finance chart API BTC-USD
